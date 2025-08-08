@@ -1,0 +1,328 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 6rem 2rem 2rem 2rem;
+  color: #fff;
+  text-align: center;
+  background: 
+    radial-gradient(circle at 50% 0%, #000000e6, #0000 60%),
+    radial-gradient(circle at 50% 100%, #000000e6, #0000 60%),
+    linear-gradient(180deg, #000, #323232, #000);
+  font-family: 'Satoshi', sans-serif;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 2.7rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 32px;
+}
+
+.cta-primary {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.05));
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  /* border-radius: 12px; */
+  padding: 16px 40px;
+  cursor: pointer;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.cta-primary:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.1));
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Hero Video Section */
+.hero-video {
+  margin-top: 3rem;
+  width: 100%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+
+.hero-video-player {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+  background: #000;
+}
+
+.hero-video-player::-webkit-media-controls-panel {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6));
+}
+
+.video-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  opacity: 0.8;
+}
+
+.video-play-button:hover {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.video-container:hover .video-play-button {
+  opacity: 1;
+}
+
+.hero-video-player:not([controls])::-webkit-media-controls {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero-content {
+    padding: 20px 8px;
+  }
+  
+  .hero-video {
+    margin-top: 2rem;
+    max-width: 95%;
+  }
+  
+  .video-container {
+    border-radius: 12px;
+  }
+  
+  .hero-video-player {
+    border-radius: 12px;
+  }
+}
+
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  /* background: rgba(15, 12, 41, 0.7); */
+  /* border-radius: 16px; */
+  /* backdrop-filter: blur(10px); */
+  /* box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); */
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  font-family: 'ClashDisplay', sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 2;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 3rem;
+  color: #a0a0a0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+  font-weight: 300;
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.hero-cta {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 2;
+}
+
+.cta-primary, .cta-secondary {
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  text-transform: uppercase;
+  /* letter-spacing: 1px; */
+  font-family: 'ClashDisplay', sans-serif;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+.cta-primary {
+  background: linear-gradient(135deg, #000000, #1a1a1a, #000000);
+  color: #fff !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  /* border: 1px solid rgba(255, 255, 255, 0.2); */
+}
+
+.cta-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1a1a1a, #333333, #1a1a1a);
+  z-index: -1;
+  transition: transform 0.5s ease;
+  border: none !important;
+}
+
+.cta-primary:hover::before {
+  transform: scale(1.05);
+}
+
+.cta-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.cta-primary:active {
+  transform: translateY(0);
+}
+
+.hero-orb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 2.75rem;
+    line-height: 1.25;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 4rem 1.5rem;
+    text-align: left;
+  }
+  
+  .hero h1 {
+    font-size: 2.25rem;
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .hero-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .cta-primary, .cta-secondary {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+}
+
+/* Orb styling */
+.hero-orb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.8;
+  filter: blur(60px);
+  will-change: transform;
+  transform: 
+    translate(
+      calc(var(--mouse-x, 0.5) * 100px - 50px),
+      calc(var(--mouse-y, 0.5) * 100px - 50px)
+    );
+  transition: transform 0.1s ease-out;
+}
+
+.hero-orb canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 80vw;
+  max-height: 80vh;
+  opacity: 0.7;
+}

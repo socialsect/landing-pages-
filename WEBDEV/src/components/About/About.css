@@ -1,0 +1,243 @@
+/* About Section */
+.about-section {
+  padding: 6rem 0;
+  background-color: var(--background);
+  color: var(--text-primary);
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-section h2 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: 4rem;
+  font-size: 1.5rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0 2rem;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.team-grid::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.team-card {
+  flex: 0 0 auto;
+  width: 300px;
+}
+
+.team-card {
+  perspective: 1000px;
+  height: 400px;
+  background: transparent;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.team-card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card-front {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  gap: 1.5rem;
+}
+
+.card-back {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  transform: rotateY(180deg);
+  color: white;
+  justify-content: space-between;
+  padding: 2.5rem 2rem;
+}
+
+.icon-wrapper {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(184, 164, 255, 0.1);
+  border: 2px solid var(--primary);
+  margin-bottom: 1rem;
+}
+
+.team-icon {
+  color: var(--primary);
+}
+
+.team-card h3 {
+  font-size: 1.75rem;
+  margin: 0.5rem 0;
+  background: linear-gradient(90deg, #fff, var(--primary-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.role {
+  color: var(--primary);
+  font-weight: 600;
+  margin: 0.25rem 0 1rem;
+  font-size: 1.1rem;
+}
+
+.bio {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: auto;
+}
+
+.social-links a {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 1600px) {
+  .team-card {
+    width: calc(25% - 2rem);
+  }
+}
+
+@media (max-width: 1400px) {
+  .about-section h2 {
+    font-size: 3.5rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1.3rem;
+    max-width: 700px;
+  }
+  
+  .team-card {
+    width: calc(25% - 1.5rem);
+  }
+}
+
+@media (max-width: 1200px) {
+  .about-section {
+    padding: 5rem 0;
+  }
+  
+  .about-section h2 {
+    font-size: 3.25rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-bottom: 3rem;
+  }
+  
+  .team-card {
+    width: calc(50% - 1rem);
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section h2 {
+    font-size: 2.75rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1.1rem;
+    padding: 0 1.5rem;
+  }
+  
+  .team-grid {
+    padding: 0 1.5rem 1.5rem;
+    justify-content: center;
+  }
+  
+  .team-card {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin-bottom: 2rem;
+  }
+  
+  .card-front,
+  .card-back {
+    padding: 1.5rem;
+  }
+  
+  .icon-wrapper {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .team-card h3 {
+    font-size: 1.5rem;
+  }
+}
